@@ -31,7 +31,7 @@ def interactions():
                 "data": {"content": "Бот работает через HTTP Interactions!"}
             })
         
-        # Команда /asuka (информация о боте и создателе)
+        # Команда /asuka (информация о боте и создателях)
         elif command_name == "asuka":
             return jsonify({
                 "type": InteractionResponseType.CHANNEL_MESSAGE_WITH_SOURCE,
@@ -47,8 +47,8 @@ def interactions():
                                 "inline": False
                             },
                             {
-                                "name": "💻 Создатель",
-                                "value": "Этот бот создан разработчиком **Nikita** на связке Flask и Render.",
+                                "name": "💻 Команда проекта",
+                                "value": "• Создатель: **@Schnitter**\n• Помощник: **@СОЯ**\n• Руководитель проекта: **@гуся**",
                                 "inline": False
                             }
                         ],
